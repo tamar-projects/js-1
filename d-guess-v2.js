@@ -1,3 +1,4 @@
+// חלק ד': משחק ניחושים V2
 // הגרלת מספר סודי שלם בין 1 ל-20
 const secretNumber = Math.floor(Math.random() * 20) + 1;
 
